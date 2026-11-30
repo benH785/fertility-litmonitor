@@ -552,5 +552,17 @@
       "recurrent_implantation_failure": 3,
       "embryo_arrest_d3_blast": 2
     }
+  },
+  {
+    "run_at": "2026-11-30T09:11:43Z",
+    "mode": "weekly",
+    "since": "2026-11-21",
+    "new_papers": 3,
+    "total_seen": 1862,
+    "digest_filename": "digest_2026-11-30.md",
+    "topic_counts": {
+      "methylation_mthfr_art": 2,
+      "embryo_arrest_d3_blast": 1
+    }
   }
 ]

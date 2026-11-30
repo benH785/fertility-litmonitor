@@ -1,0 +1,208 @@
+{
+  "digest_date": "2026-11-30",
+  "generated_at": "2026-11-30T09:11:43Z",
+  "mode": "weekly",
+  "window_start": "2026-11-21",
+  "paper_count": 3,
+  "topic_counts": {
+    "methylation_mthfr_art": 2,
+    "embryo_arrest_d3_blast": 1
+  },
+  "topics": {
+    "agonist_vs_dual_trigger": {
+      "label": "Dual vs agonist trigger",
+      "priority": "high"
+    },
+    "agonist_trigger_suboptimal": {
+      "label": "Suboptimal agonist trigger response",
+      "priority": "high"
+    },
+    "premature_ovulation": {
+      "label": "Premature ovulation",
+      "priority": "high"
+    },
+    "lead_follicle_oversize": {
+      "label": "Lead follicle size & trigger timing",
+      "priority": "high"
+    },
+    "zymot_microfluidic": {
+      "label": "ZyMot / microfluidic sperm selection",
+      "priority": "high"
+    },
+    "sperm_dna_fragmentation": {
+      "label": "Sperm DNA fragmentation (single-strand) & ART",
+      "priority": "high"
+    },
+    "sperm_dna_double_strand": {
+      "label": "Sperm double-strand DNA damage",
+      "priority": "high"
+    },
+    "tese_high_dfi": {
+      "label": "TESE for high DFI",
+      "priority": "high"
+    },
+    "pgta_advanced_age": {
+      "label": "PGT-A in advanced maternal age",
+      "priority": "high"
+    },
+    "blastocyst_grading_outcomes": {
+      "label": "Blastocyst grading & outcomes",
+      "priority": "medium"
+    },
+    "antagonist_protocol_normoresponder": {
+      "label": "Antagonist protocol in normo-responders",
+      "priority": "medium"
+    },
+    "intercycle_interval": {
+      "label": "Inter-cycle interval",
+      "priority": "low"
+    },
+    "methylation_mthfr_art": {
+      "label": "MTHFR / methylation & ART",
+      "priority": "high"
+    },
+    "one_pn_embryos": {
+      "label": "1PN / abnormal fertilisation",
+      "priority": "high"
+    },
+    "ss31_elamipretide": {
+      "label": "SS-31 / elamipretide & fertility",
+      "priority": "high"
+    },
+    "rapamycin": {
+      "label": "Rapamycin / sirolimus & fertility",
+      "priority": "high"
+    },
+    "embryo_arrest_d3_blast": {
+      "label": "Embryo arrest & blastulation",
+      "priority": "high"
+    },
+    "antioxidant_culture_media": {
+      "label": "Antioxidant culture media",
+      "priority": "high"
+    },
+    "growth_hormone_adjuvant": {
+      "label": "Growth hormone adjuvant in IVF",
+      "priority": "medium"
+    },
+    "time_lapse_morphokinetics": {
+      "label": "Time-lapse / morphokinetic embryo selection",
+      "priority": "medium"
+    },
+    "duostim_luteal_phase": {
+      "label": "DuoStim / luteal-phase stimulation",
+      "priority": "high"
+    },
+    "picsi_hyaluronan_binding": {
+      "label": "PICSI / hyaluronan binding sperm selection",
+      "priority": "medium"
+    },
+    "imsi_high_mag_morphology": {
+      "label": "IMSI / high-magnification sperm morphology",
+      "priority": "medium"
+    },
+    "endometrial_receptivity_era": {
+      "label": "Endometrial receptivity testing (ERA / ER-Map)",
+      "priority": "medium"
+    },
+    "recurrent_implantation_failure": {
+      "label": "Recurrent implantation failure",
+      "priority": "high"
+    },
+    "haploid_embryos_decondensation": {
+      "label": "Haploid embryos & sperm decondensation",
+      "priority": "high"
+    },
+    "varicocele_embolisation_ivf": {
+      "label": "Varicocele embolisation & IVF",
+      "priority": "high"
+    },
+    "choline_pemt_pregnancy": {
+      "label": "Choline / PEMT & pregnancy",
+      "priority": "medium"
+    },
+    "methylfolate_vs_folic_acid_ivf": {
+      "label": "Methylfolate vs folic acid in IVF",
+      "priority": "medium"
+    }
+  },
+  "journals_monitored": [
+    "Hum Reprod",
+    "Hum Reprod Update",
+    "Hum Reprod Open",
+    "Fertil Steril",
+    "F S Rep",
+    "F S Sci",
+    "Reprod Biomed Online",
+    "J Assist Reprod Genet",
+    "Reprod Biol Endocrinol",
+    "Hum Fertil (Camb)",
+    "Reprod Sci",
+    "Andrology",
+    "Mol Hum Reprod",
+    "Reproduction",
+    "Biol Reprod",
+    "Reprod Fertil Dev",
+    "Asian J Androl",
+    "Andrologia"
+  ],
+  "papers": [
+    {
+      "pmid": "43083874",
+      "title": "Oocyte-borne alterations in extraembryonic tissue DNA methylation of day 14 embryos: insights from an in vitro - in vivo bovine model.",
+      "journal": "Hum Reprod",
+      "pub_date": "2026-11-25",
+      "authors": [
+        "Marei WFA",
+        "Ibrahim J",
+        "Desmet KLJ",
+        "Meulders B",
+        "Leroy JLMR"
+      ],
+      "abstract": "STUDY QUESTION: Does metabolic stress during oocyte maturation contribute to epigenetic modifications in extraembryonic tissues (EXT) during post-hatching embryo development?\n\nSUMMARY ANSWER: Morphologically normal blastocysts derived from metabolically compromised oocytes (in a bovine model) and transferred to healthy cow uteri exhibit pronounced alterations in DNA methylation in their EXT on Day 14.\n\nWHAT IS KNOWN ALREADY: Preconception obesity and lipotoxicity, among other maternal causes of metabolic stress, have been suggested to influence offspring health via epigenetic programming; however, most models used to study these associations do not allow distinction between potential oocyte-borne effects (before DNA methylation erasure), and post-conception changes induced in the embryo after de novo methylation or later during gestation. In addition, most of the studies focus on effects on the embryo proper and overlook possible oocyte-borne effects on the trophoblast-derived EXT, crucial for placental development.\n\nSTUDY DESIGN, SIZE, DURATION: We used a bovine in vitro embryo transfer model which utilizes in vitro embryo production, non-invasive embryo transfer, and recovery to study effects on post-hatching development. We exposed bovine oocytes during IVM (24\u2009h) to a pathophysiological lipotoxic concentration of palmitic acid (PA), as a model to induce metabolic and oxidative stress in the oocytes. PA is the most predominant free fatty acid (FFA) in the follicular fluid linked with reduced pregnancy rates in obese women. A control group was supplemented with physiological basal concentrations of FFAs (BASAL). Fertilization and embryo culture took place in vitro under standard FFA-free conditions. Only morphologically normal, expanded, Day 7.7 blastocysts (pools of 8) were transferred to eight healthy synchronized cows (4 cows per treatment). The experiment was repeated once using the same cows for the other treatment (cross-over design). Embryos were recovered by non-invasive flushing on Day 14, morphologically assessed, and sexed. Previously published results showed that most of the embryos produced and recovered were males, and that the EXT of the male tubular embryos were the most affected by the PA exposure at the transcriptomic level. Here, DNA samples of the same EXT samples of the male tubular embryos were analysed using whole-genome bisulfite sequencing (WGBS) to study the impact on DNA methylation and integrate the results with the gene expression profile.\n\nPARTICIPANTS/MATERIALS, SETTING, METHODS: WGBS DNA methylation analysis was performed by an external specialized genomics service provider. Differential methylation analysis was carried out using the MethylKit package in R, with stringent thresholds of \u226525% mean methylation difference and a false discovery rate \u2264 0.05. Annotation of differentially methylated positions (DMPs) and differentially methylated genes (DMGs) was performed in R using bosTau9 annotation. Functional enrichment of the DMGs was done using gProfiler.\n\nMAIN RESULTS AND THE ROLE OF CHANCE: Compared to BASAL embryos, exposure of oocytes to high PA during IVM resulted in widespread epigenetic alterations in day-14 EXT in the morphologically well-developed tubular embryos. WGBS revealed that 2.39% of the analysed cytosine-p-guanine sites were differentially methylated, and 80.67% of these sites were hypermethylated. These changes were distributed across all chromosomes and regions, with a pronounced effect on the X chromosome. Gene annotation showed that 5599 genes were differentially methylated (within gene bodies and/or promoter regions). Top quartile DMGs were enriched in pathways critical for development, cell signalling, cell differentiation, regulation of cell communication, and cell adhesion. Notably, several imprinted genes (e.g. IGF2, MEST, H19) and miRNA-encoding genes were differentially methylated, suggesting disruption of imprinting and regulatory networks essential for trophoblast function. Integration with previously published transcriptomic data from the same embryos revealed overlapping alterations in genes involved in extracellular matrix organization, angiogenesis, and metabolic adaptation, reinforcing the concept of oocyte-borne epigenetic programming. Integration analysis with the transcriptomics data showed that some of the methylation changes aligned with differences in gene expression.\n\nLARGE SCALE DATA: The WGBS raw data files are available via the NCBI's Gene Expression Omnibus (GEO) repository, accession number GSE316675. The RNAseq datasets are available via the NCBI's GEO accession number GSE127889. Datasets of DMPs and DMGs and their gene ontology (GO) functions are available in the Mendeley dataset http://dx.doi.org/10.17632/ffhn62sj7x.2, while the RNAseq differentially expressed genes and their GO functions are available in the Mendeley dataset http://dx.doi.org/10.17632/my2z7dvk9j.2.\n\nLIMITATIONS, REASONS FOR CAUTION: This study utilized a bovine in vitro embryo transfer model to enable non-invasive recovery of post-hatching embryos, which differs from human implantation dynamics. While species-specific differences exist in trophoblast elongation and placental architecture, the fundamental processes of epigenetic regulation and lipotoxic stress responses are conserved across mammals. Nevertheless, extrapolation to human reproduction should be approached cautiously. Yet, the findings provide crucial mechanistic insights relevant to oocyte-borne altered epigenetic programming under maternal metabolic health disorders.\n\nWIDER IMPLICATIONS OF THE FINDINGS: These results highlight the critical role of the maternal metabolic health impact on oocyte quality in shaping epigenetic programming of EXT, with potential consequences for post-hatching embryo maternal communication, adhesion, and placental development, indirectly influencing foetal growth and offspring health. The findings underscore the importance of optimizing maternal metabolic status before conception as a strategy to prevent adverse epigenetic carry-over effects, to improve fertility outcomes, and to reduce long-term risks associated with maternal obesity. Persistent epigenetic effects may occur when producing and transferring blastocysts from metabolically compromised oocytes even if these embryos look morphologically normal.\n\nFUNDING: This study was supported by the Flemish Research Fund (FWO grant 11L8716N and FWO grant G064026N).\n\nDISCLOSURES: The authors declare that there are no conflicts of interest.",
+      "doi": "10.1093/humrep/deag174",
+      "matched_searches": [
+        "methylation_mthfr_art"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43083874/",
+      "doi_url": "https://doi.org/10.1093/humrep/deag174"
+    },
+    {
+      "pmid": "43083989",
+      "title": "Latent developmental-arrest burden after cleavage-stage transfer: a counterfactual reanalysis of a published IVF cohort.",
+      "journal": "J Assist Reprod Genet",
+      "pub_date": "2026-11-25",
+      "authors": [
+        "Dirican EK",
+        "Olgan \u015e"
+      ],
+      "abstract": "PURPOSE: To estimate how many cleavage-stage (day-3) transfers in low-zygote IVF cycles occurred where extended culture would have been expected to yield no transferable blastocyst, and how this changes the pregnancy comparison.\n\nMETHODS: Counterfactual secondary analysis of a published single-center cohort of 1116 first fresh cycles allocated to transfer day by weekday of oocyte retrieval (584\u00a0day 3; 532\u00a0day 5, including 70 cancellations). Zygote-specific day-5 cancellation rates were applied to the day-3 arm to estimate latent-arrest cycles; day-5 per-protocol clinical pregnancy was compared with the implied rate in the remaining day-3 cycles. Sensitivity analyses varied the pregnancy probability of latent-arrest cycles, between-arm exchangeability, and the cancellation-rate estimator.\n\nRESULTS: Observed day-5 cancellation fell from 37.3% at one zygote to 4.5% at five. An estimated 22.1% (95% CI 17.3-26.8) of 471\u00a0day-3 cycles with\u2009\u2264\u20095 zygotes were latent-arrest cycles, 85% with one or two zygotes. The residual difference (day-5 per-protocol minus implied day-3-progressable rate) was\u2009-\u20091.3 percentage points (95% CI\u2009-\u20098.6 to 5.7), neither demonstrating equivalence nor excluding a difference, and ranged from\u2009-\u20097.4 to\u2009+\u20097.2 across one-at-a-time sensitivity analyses. With\u2009\u2265\u20096 zygotes, it was 23.6 points (95% CI 11.7-35.4), remaining above 22 throughout.\n\nCONCLUSIONS: Under assumptions these data cannot test, about one in five cleavage-stage transfers in low-zygote cycles occurred where extended culture was expected to yield no transferable blastocyst; whether those embryos could have implanted is unknown. Live birth was not recorded; the estimates may inform counseling and prospective studies of cumulative live birth, not transfer policy.",
+      "doi": "10.1007/s10815-026-04088-6",
+      "matched_searches": [
+        "embryo_arrest_d3_blast"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43083989/",
+      "doi_url": "https://doi.org/10.1007/s10815-026-04088-6"
+    },
+    {
+      "pmid": "43073637",
+      "title": "Civilization, assisted reproduction, and the human genome: from relaxed selection to technological correction.",
+      "journal": "J Assist Reprod Genet",
+      "pub_date": "2026-11-23",
+      "authors": [
+        "\u0141ukaszuk KJ",
+        "\u0141ukaszuk A",
+        "Jatkowska N",
+        "Jakiel G",
+        "Woc\u0142awek-Potocka I"
+      ],
+      "abstract": "Assisted reproductive technologies (ART) are now a structural component of reproduction in high-income societies, yet their population-level genetic and clinical consequences remain incompletely characterised. This structured narrative review integrates evolutionary genetics, reproductive epidemiology, ART outcomes, and bioethics. Evidence is strongest for paternal-age-associated de novo mutations, expanded carrier screening (ECS), preimplantation genetic testing for monogenic disorders (PGT-M), and the limitations of testing for polygenic disorders (PGT-P). Moderate, direct but limited adult offspring evidence suggests that intracytoplasmic sperm injection (ICSI) used for paternal male-factor infertility can permit intergenerational transmission of infertility-associated phenotypes. ART-associated imprinting and methylation evidence is moderate but confounded by parental subfertility. Repeated donor use may concentrate pathogenic variants; delayed childbearing selection on ovarian reserve and laboratory-derived chemical exposures remain hypothesis-generating. ECS and PGT-M primarily reduce affected pregnancies or births among identified at-risk couples; they do not directly remove carrier alleles or demonstrate a reduction in population mutation load. The population genetic and clinical impact of modern reproduction therefore depends on practice and policy. Coupling ART with ECS, accessible PGT-M and donor governance may reduce preventable inherited disease while preserving reproductive autonomy.",
+      "doi": "10.1007/s10815-026-04082-y",
+      "matched_searches": [
+        "methylation_mthfr_art"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43073637/",
+      "doi_url": "https://doi.org/10.1007/s10815-026-04082-y"
+    }
+  ]
+}
