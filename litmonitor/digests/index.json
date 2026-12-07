@@ -1,5 +1,21 @@
 [
   {
+    "filename": "digest_2026-12-07.json",
+    "digest_date": "2026-12-07",
+    "generated_at": "2026-12-07T09:11:10Z",
+    "mode": "weekly",
+    "paper_count": 9,
+    "topic_counts": {
+      "rapamycin": 1,
+      "choline_pemt_pregnancy": 1,
+      "pgta_advanced_age": 1,
+      "embryo_arrest_d3_blast": 3,
+      "time_lapse_morphokinetics": 2,
+      "recurrent_implantation_failure": 1,
+      "lead_follicle_oversize": 1
+    }
+  },
+  {
     "filename": "digest_2026-11-30.json",
     "digest_date": "2026-11-30",
     "generated_at": "2026-11-30T09:11:43Z",
