@@ -1,0 +1,329 @@
+{
+  "digest_date": "2026-12-14",
+  "generated_at": "2026-12-14T09:12:47Z",
+  "mode": "weekly",
+  "window_start": "2026-12-05",
+  "paper_count": 8,
+  "topic_counts": {
+    "sperm_dna_fragmentation": 3,
+    "pgta_advanced_age": 3,
+    "embryo_arrest_d3_blast": 1,
+    "time_lapse_morphokinetics": 2,
+    "endometrial_receptivity_era": 1,
+    "varicocele_embolisation_ivf": 1,
+    "zymot_microfluidic": 1
+  },
+  "topics": {
+    "agonist_vs_dual_trigger": {
+      "label": "Dual vs agonist trigger",
+      "priority": "high"
+    },
+    "agonist_trigger_suboptimal": {
+      "label": "Suboptimal agonist trigger response",
+      "priority": "high"
+    },
+    "premature_ovulation": {
+      "label": "Premature ovulation",
+      "priority": "high"
+    },
+    "lead_follicle_oversize": {
+      "label": "Lead follicle size & trigger timing",
+      "priority": "high"
+    },
+    "zymot_microfluidic": {
+      "label": "ZyMot / microfluidic sperm selection",
+      "priority": "high"
+    },
+    "sperm_dna_fragmentation": {
+      "label": "Sperm DNA fragmentation (single-strand) & ART",
+      "priority": "high"
+    },
+    "sperm_dna_double_strand": {
+      "label": "Sperm double-strand DNA damage",
+      "priority": "high"
+    },
+    "tese_high_dfi": {
+      "label": "TESE for high DFI",
+      "priority": "high"
+    },
+    "pgta_advanced_age": {
+      "label": "PGT-A in advanced maternal age",
+      "priority": "high"
+    },
+    "blastocyst_grading_outcomes": {
+      "label": "Blastocyst grading & outcomes",
+      "priority": "medium"
+    },
+    "antagonist_protocol_normoresponder": {
+      "label": "Antagonist protocol in normo-responders",
+      "priority": "medium"
+    },
+    "intercycle_interval": {
+      "label": "Inter-cycle interval",
+      "priority": "low"
+    },
+    "methylation_mthfr_art": {
+      "label": "MTHFR / methylation & ART",
+      "priority": "high"
+    },
+    "one_pn_embryos": {
+      "label": "1PN / abnormal fertilisation",
+      "priority": "high"
+    },
+    "ss31_elamipretide": {
+      "label": "SS-31 / elamipretide & fertility",
+      "priority": "high"
+    },
+    "rapamycin": {
+      "label": "Rapamycin / sirolimus & fertility",
+      "priority": "high"
+    },
+    "embryo_arrest_d3_blast": {
+      "label": "Embryo arrest & blastulation",
+      "priority": "high"
+    },
+    "antioxidant_culture_media": {
+      "label": "Antioxidant culture media",
+      "priority": "high"
+    },
+    "growth_hormone_adjuvant": {
+      "label": "Growth hormone adjuvant in IVF",
+      "priority": "medium"
+    },
+    "time_lapse_morphokinetics": {
+      "label": "Time-lapse / morphokinetic embryo selection",
+      "priority": "medium"
+    },
+    "duostim_luteal_phase": {
+      "label": "DuoStim / luteal-phase stimulation",
+      "priority": "high"
+    },
+    "picsi_hyaluronan_binding": {
+      "label": "PICSI / hyaluronan binding sperm selection",
+      "priority": "medium"
+    },
+    "imsi_high_mag_morphology": {
+      "label": "IMSI / high-magnification sperm morphology",
+      "priority": "medium"
+    },
+    "endometrial_receptivity_era": {
+      "label": "Endometrial receptivity testing (ERA / ER-Map)",
+      "priority": "medium"
+    },
+    "recurrent_implantation_failure": {
+      "label": "Recurrent implantation failure",
+      "priority": "high"
+    },
+    "haploid_embryos_decondensation": {
+      "label": "Haploid embryos & sperm decondensation",
+      "priority": "high"
+    },
+    "varicocele_embolisation_ivf": {
+      "label": "Varicocele embolisation & IVF",
+      "priority": "high"
+    },
+    "choline_pemt_pregnancy": {
+      "label": "Choline / PEMT & pregnancy",
+      "priority": "medium"
+    },
+    "methylfolate_vs_folic_acid_ivf": {
+      "label": "Methylfolate vs folic acid in IVF",
+      "priority": "medium"
+    }
+  },
+  "journals_monitored": [
+    "Hum Reprod",
+    "Hum Reprod Update",
+    "Hum Reprod Open",
+    "Fertil Steril",
+    "F S Rep",
+    "F S Sci",
+    "Reprod Biomed Online",
+    "J Assist Reprod Genet",
+    "Reprod Biol Endocrinol",
+    "Hum Fertil (Camb)",
+    "Reprod Sci",
+    "Andrology",
+    "Mol Hum Reprod",
+    "Reproduction",
+    "Biol Reprod",
+    "Reprod Fertil Dev",
+    "Asian J Androl",
+    "Andrologia"
+  ],
+  "papers": [
+    {
+      "pmid": "43167485",
+      "title": "Influence of male factors on embryo ploidy status in young women (age\u2009<\u200935).",
+      "journal": "J Assist Reprod Genet",
+      "pub_date": "2026-12-10",
+      "authors": [
+        "Jia M",
+        "Xue X"
+      ],
+      "abstract": "OBJECTIVE: To investigate the association between paternal age, sperm quality, and their combined effect on embryo ploidy status in patients undergoing preimplantation genetic testing for aneuploidy (PGT-A) and preimplantation genetic testing for monogenic disorders (PGT-M), independent of maternal age.\n\nDESIGN: This single-center retrospective cohort study included 3,252 biopsied blastocysts from 959 PGT-A and PGT-M cycles performed between January 2018 and January 2026. To isolate the effect of paternal factors, analyses focused on male patients whose female partners were younger than 35\u00a0years. The associations of paternal age and sperm quality with embryo ploidy status-including euploidy, aneuploidy, whole-chromosome aneuploidy, segmental aneuploidy, and mosaicism-were systematically evaluated.\n\nRESULTS: In women aged\u2009<\u200935 years, a significant nonlinear relationship between male age and aneuploidy rate was identified (P\u2009<\u20090.01). Restricted cubic spline (RCS) analysis showed that aneuploidy risk increased when male age exceeded 35 years. Multivariable regression analysis showed that male age (<\u200935, 35-37, and\u2009\u2265\u200938 years), female age, embryo developmental rate, and embryo quality were significantly associated with euploidy rates. The adjusted odds ratio (OR) was 0.64 (95% confidence interval [CI], 0.49-0.85) for the male age\u2009\u2265\u200938 years group. By ploidy type, whole-chromosome aneuploidy was significantly higher in the\u2009\u2265\u200938\u00a0years group than in the\u2009<\u200935\u00a0years group (22.9% vs. 13.9%; adjusted OR, 1.83; 95% CI, 1.30-2.58). In contrast, segmental aneuploidy and mosaicism rates were comparable across male age groups (adjusted ORs: 1.09 [95% CI, 0.68-1.77] and 1.15 [95% CI, 0.79-1.69], respectively) and were influenced primarily by embryo quality. Sperm quality parameters (DNA fragmentation index [DFI], concentration, motility, and morphology) showed no significant association with ploidy status.\n\nCONCLUSION: Paternal age independently affects blastocyst ploidy status, regardless of maternal age. In particular, advanced paternal age contributes to chromosomal instability. Crucially, although standard sperm quality metrics were more influential on fertility than on ploidy status, this suggests that the effect of male aging on embryo genetics is mediated by factors beyond conventional assessment. These results underscore that male age is a pertinent variable in assisted reproductive technology (ART), warranting consideration during patient counseling and treatment planning.",
+      "doi": "10.1007/s10815-026-04098-4",
+      "matched_searches": [
+        "sperm_dna_fragmentation",
+        "pgta_advanced_age"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43167485/",
+      "doi_url": "https://doi.org/10.1007/s10815-026-04098-4"
+    },
+    {
+      "pmid": "43160561",
+      "title": "Embryo Euploidy Rate: The Missing KPI in IVF and PGT Laboratory Quality Management: Why Euploidy Rate Should Be Tracked, Benchmarked, and Made Publicly Available.",
+      "journal": "F S Sci",
+      "pub_date": "2026-12-09",
+      "authors": [
+        "Dahan MH",
+        "Coutu Nadeau LP"
+      ],
+      "abstract": "Studies suggest that IVF laboratory conditions exert an independent influence on embryo euploidy rates. This variation is likely affected by many factors, including temperature, culture media composition, pH, osmolality, oxygen concentration, biopsy technique, and handling protocols. Other factors involved include the laboratory where the cells are tested and the platform used by that laboratory. IVF centers tend to send all their PGT-A testing to a single laboratory to which they are contracted. Euploidy rate is measurable, age-adjustable, and directly actionable, and as such makes an ideal laboratory KPI with a direct influence on live birth outcomes. The need to report these age-stratified rates is based on three pillars: patient autonomy, clinical accountability, and system-level improvement. In the following article, we will make an argument that embryo euploidy rate is a missing laboratory KPI, that should be reported when available by both the IVF center and the testing laboratories.",
+      "doi": "10.1016/j.xfss.2026.11.001",
+      "matched_searches": [
+        "pgta_advanced_age"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43160561/",
+      "doi_url": "https://doi.org/10.1016/j.xfss.2026.11.001"
+    },
+    {
+      "pmid": "43152695",
+      "title": "Leucine-rich Repeat Protein LRRC37A Supports IAM-PT-NE Complex Assembly and Sperm Head Morphogenesis in Mouse Spermiogenesis\u2020.",
+      "journal": "Biol Reprod",
+      "pub_date": "2026-12-08",
+      "authors": [
+        "Li Y",
+        "Xu X",
+        "Zuo H",
+        "Chen J",
+        "Liu L",
+        "Ye Y",
+        "Zhan Y",
+        "Liu S",
+        "Xiao Z",
+        "Yang X",
+        "Zhang J",
+        "Liu M"
+      ],
+      "abstract": "Sperm head morphogenesis depends on structural linkage among the acrosome, perinuclear theca (PT), and nuclear envelope (NE), as demonstrated by multiple mutant mouse models; nevertheless, the molecular mechanisms governing this ternary complex remain poorly defined. Here, we demonstrate that the testis-specific protein LRRC37A is essential for maintaining sperm head integrity and male fertility. Male Lrrc37a knockout (Lrrc37a-/-) mice are completely infertile, generating sperm with severe head malformations, acrosome detachment from the NE, and disorganized PT architecture. LRRC37A, which specifically localizes to the acrosome during spermiogenesis, when depleted, alters protein abundance and disrupts the subcellular localization of core acroplaxome proteins (ACTRT3, ACTL7A, SPACA1) and nuclear envelope protein DPY19L2, impairing assembly of the inner acrosomal membrane-perinuclear theca-nuclear envelope (IAM-PT-NE) complex. Furthermore, Lrrc37a-/- sperm exhibit impaired motility, elevated DNA fragmentation and aberrant PLCZ1 localization, causing low fertilization rates and embryonic arrest following IVF and ICSI. Collectively, our data suggest that LRRC37A may function as an acrosome-resident scaffold coordinating crosstalk among organelles, cytoskeleton and the nuclear envelope to facilitate sperm head shaping. This work sheds light on the mechanisms underlying male infertility and nominates LRRC37A as a candidate pathogenic gene for teratozoospermia and globozoospermia.",
+      "doi": "10.1093/biolre/ioag272",
+      "matched_searches": [
+        "sperm_dna_fragmentation",
+        "embryo_arrest_d3_blast"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152695/",
+      "doi_url": "https://doi.org/10.1093/biolre/ioag272"
+    },
+    {
+      "pmid": "43154423",
+      "title": "From KPIs to intelligent prediction: Rethinking performance assessment in the IVF laboratory.",
+      "journal": "Fertil Steril",
+      "pub_date": "2026-12-08",
+      "authors": [
+        "Coticchio G",
+        "Cimadomo D",
+        "Rienzi L"
+      ],
+      "abstract": "Performance assessment in IVF laboratories has evolved from consensus-based key performance indicators (KPIs) toward more sophisticated, data-driven approaches. While the Istanbul Consensus established a standardized framework for monitoring laboratory performance, important limitations remain, particularly regarding biological variability and predictive capability. Emerging technologies, including time-lapse imaging, artificial intelligence, and advanced computational methods, offer opportunities for dynamic, risk-adjusted, and predictive surveillance. Future quality management should integrate conventional KPIs with explainable, continuously monitored models that better distinguish laboratory performance from patient-related variability.",
+      "doi": "10.1016/j.fertnstert.2026.12.002",
+      "matched_searches": [
+        "time_lapse_morphokinetics"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43154423/",
+      "doi_url": "https://doi.org/10.1016/j.fertnstert.2026.12.002"
+    },
+    {
+      "pmid": "43152752",
+      "title": "The glycobiome and microbiome as central modulators of reproductive immunity and female fertility.",
+      "journal": "Biol Reprod",
+      "pub_date": "2026-12-08",
+      "authors": [
+        "Majewska-Szczepanik M",
+        "Kowalczyk P",
+        "Bodaszewska-Luba\u015b M",
+        "Link-Lenczowski P"
+      ],
+      "abstract": "Glycosylation-the enzymatic attachment of sugar moieties to proteins and lipids-is one of the most abundant post-translational modifications in living systems. In the female reproductive tract, glycans constitute the structural backbone of cervicovaginal mucus, regulate cell-surface receptor function, and orchestrate immune signalling at the maternal-fetal interface. Despite their ubiquity, the integrated roles of glycosylation, steroid hormones, and the reproductive microbiome in governing fertility remain incompletely understood. This review synthesises current evidence on how the reproductive glycobiome interacts with ovarian steroid hormones, the vaginal and uterine microbiomes, and immune pathways to influence endometrial receptivity, trophoblast function, and maternal-fetal tolerance. We discuss hormone-dependent regulation of glycosyltransferases and glycan structures, glycan-mediated mechanisms controlling embryo attachment and trophoblast invasion, and the roles of sialylation, fucosylation, Siglec interactions, HLA-G, IgG glycoforms, and hCG glycoforms in reproductive immune regulation. We further examine how microbial glycan binding and glycosidase activity can remodel mucosal glycoconjugates and how cervicovaginal and endometrial microbiome profiles are associated with reproductive outcomes. Particular emphasis is placed on distinguishing experimentally supported mechanisms from clinical associations in recurrent implantation failure, recurrent pregnancy loss, pre-eclampsia, and preterm birth. Collectively, current evidence supports glycosylation as a dynamic regulatory layer integrating hormonal, microbial, and immunological signals across the female reproductive tract. However, many disease-associated glycan signatures remain observational, and their causal significance requires functional and longitudinal validation. Defining these mechanisms may improve biomarker development and identify new therapeutic targets in reproductive medicine.",
+      "doi": "10.1093/biolre/ioag270",
+      "matched_searches": [
+        "endometrial_receptivity_era"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43152752/",
+      "doi_url": "https://doi.org/10.1093/biolre/ioag270"
+    },
+    {
+      "pmid": "43155047",
+      "title": "From feature selection to fertility prediction: defining the role of evolutionary machine learning after varicocele repair.",
+      "journal": "Asian J Androl",
+      "pub_date": "2026-12-08",
+      "authors": [
+        "Crafa A",
+        "Russo M",
+        "Cannarella R",
+        "G\u00fcl M",
+        "Compagnone M",
+        "Mongio\u00ec LM",
+        "Cannarella V",
+        "Condorelli RA",
+        "Vignera S",
+        "Calogero AE"
+      ],
+      "abstract": "(no abstract available)",
+      "doi": "10.4103/aja202680",
+      "matched_searches": [
+        "varicocele_embolisation_ivf"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43155047/",
+      "doi_url": "https://doi.org/10.4103/aja202680"
+    },
+    {
+      "pmid": "43148887",
+      "title": "SPERM SEPARATION METHOD AND LIVE BIRTH RATES AFTER SINGLE EUPLOID EMBRYO TRANSFER: A PROPENSITY-MATCHED COHORT STUDY.",
+      "journal": "Fertil Steril",
+      "pub_date": "2026-12-07",
+      "authors": [
+        "Hatch A",
+        "Hernandez-Nieto C",
+        "Vaidya M",
+        "Mejia-Fernandez L",
+        "Alkon-Meadows T",
+        "Lee JA",
+        "Mukherjee T",
+        "Copperman AB",
+        "Bar-Chama N"
+      ],
+      "abstract": "OBJECTIVE: To compare reproductive outcomes following single euploid embryo transfer (SEET) in IVF/ICSI-PGT-A cycles using sperm separation devices (SSD) versus density gradient centrifugation (DGC).\n\nDESIGN: Retrospective propensity score-matched study.\n\nSUBJECTS: A total of 3,333 ICSI/PGT-A cycles from 2,509 couples were analyzed. Patients with chromosomal translocations, recurrent pregnancy loss, uterine factor infertility, or severe male factor infertility (concentration <5 million/mL or total motile count <1 million) were excluded. The DGC group (n=2,499) was propensity score-matched 3:1 to the SSD group (n=834) using oocyte age, anti-M\u00fcllerian hormone (AMH), BMI, semen provider age, and treatment year.\n\nEXPOSURE: Sperm preparation by SSD versus standard DGC prior to ICSI.\n\nMAIN OUTCOME MEASURES: The primary embryologic outcome was euploidy rate per biopsied blastocyst. The primary clinical outcome was live birth rate (LBR) per SEET. Secondary outcomes included fertilization, blastulation, biopsied embryo rates, biochemical pregnancy loss, and clinical pregnancy.\n\nRESULTS: Compared with SSD, DGC cycles demonstrated higher rates of blastulation (65.6% vs. 60.1%, p<0.0001), biopsied embryo (44.6% vs. 38.7%, p<0.0001), and euploidy (52.4% vs. 48.7%, p=0.0002), with lower rate of mosaicism (11.9% vs. 13.8%, p=0.003) on univariate analysis. After multivariable adjustment, SSD was not significantly associated with rate of fertilization (aOR 1.11, 95% CI 0.91-1.35), blastulation (aOR 0.91, 95% CI 0.81-1.02), biopsied embryo (aOR 0.91, 95% CI 0.82-1.01), euploidy (aOR 0.90, 95% CI 0.81-1.008), or mosaicism (aOR 1.17, 95% CI 0.96-1.43). Among 1,944 SEET cycles (1,497 DGC vs. 447 SSD), implantation rates were comparable between groups (77.2% vs. 76.5%, p=0.77). After multivariable adjustment, SSD use was associated with higher odds of clinical pregnancy (aOR 1.66, 95% CI 1.06-2.58), live birth (aOR 1.53, 95% CI 1.12-2.09), and lower odds of biochemical pregnancy loss (aOR 0.66, 95% CI 0.45-0.97).\n\nCONCLUSION: SSD use was associated with equivalent embryonic development outcomes compared with DGC. However, among patients undergoing SEET, SSD use was independently associated with higher live birth and lower biochemical pregnancy loss, suggesting a clinically meaningful benefit at the implantation level beyond chromosomal selection. These findings support consideration of SSD in patients undergoing SEET and warrant further validation in prospective randomized trials with prespecified eligibility criteria.",
+      "doi": "10.1016/j.fertnstert.2026.11.037",
+      "matched_searches": [
+        "zymot_microfluidic",
+        "sperm_dna_fragmentation",
+        "pgta_advanced_age"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43148887/",
+      "doi_url": "https://doi.org/10.1016/j.fertnstert.2026.11.037"
+    },
+    {
+      "pmid": "43147400",
+      "title": "Correction: Recombinant LH supplementation during ovarian stimulation modulates early embryo morphokinetics without affecting IVF outcomes in normal responders: a retrospective time-lapse study.",
+      "journal": "J Assist Reprod Genet",
+      "pub_date": "2026-12-07",
+      "authors": [
+        "Canosa S",
+        "Paschero C",
+        "Racca C",
+        "Bergandi L",
+        "Marozio L",
+        "Revelli A",
+        "Gennarelli G"
+      ],
+      "abstract": "(no abstract available)",
+      "doi": "10.1007/s10815-026-04091-x",
+      "matched_searches": [
+        "time_lapse_morphokinetics"
+      ],
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43147400/",
+      "doi_url": "https://doi.org/10.1007/s10815-026-04091-x"
+    }
+  ]
+}

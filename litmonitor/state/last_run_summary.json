@@ -1,17 +1,17 @@
 {
-  "run_at": "2026-12-07T09:11:10Z",
+  "run_at": "2026-12-14T09:12:47Z",
   "mode": "weekly",
-  "since": "2026-11-28",
-  "new_papers": 9,
-  "total_seen": 1871,
-  "digest_filename": "digest_2026-12-07.md",
+  "since": "2026-12-05",
+  "new_papers": 8,
+  "total_seen": 1879,
+  "digest_filename": "digest_2026-12-14.md",
   "topic_counts": {
-    "rapamycin": 1,
-    "choline_pemt_pregnancy": 1,
-    "pgta_advanced_age": 1,
-    "embryo_arrest_d3_blast": 3,
+    "sperm_dna_fragmentation": 3,
+    "pgta_advanced_age": 3,
+    "embryo_arrest_d3_blast": 1,
     "time_lapse_morphokinetics": 2,
-    "recurrent_implantation_failure": 1,
-    "lead_follicle_oversize": 1
+    "endometrial_receptivity_era": 1,
+    "varicocele_embolisation_ivf": 1,
+    "zymot_microfluidic": 1
   }
 }
